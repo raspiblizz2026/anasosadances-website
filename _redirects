@@ -1,0 +1,9 @@
+# Old Squarespace addresses -> new pages (keeps old links and Google results working)
+/our-juice        /about        301
+/pagecv           /about        301
+/videogallery     /work         301
+/fims             /work         301
+/drome            /             301
+/workshops        /teaching     301
+/contact-anasosa  /contact      301
+/subscribe        /contact      301
