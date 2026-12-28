@@ -50,7 +50,7 @@ Do these in order. Keep the Squarespace site running until step 4 is finished, s
 3. Pick `anasosadances-website`. If it isn't listed, click **Configure the Netlify app on GitHub** and give it access to that repository.
 4. Leave **Build command** empty. Set **Publish directory** to `.` (a single dot). Click **Deploy**.
 5. After about a minute you get a test address like `something-123.netlify.app`. Open it and check the site.
-6. Turn on the forms: in Netlify, go to **Forms** → **Enable form detection**. Then deploy once more (**Deploys** → **Trigger deploy** → **Deploy site**).
+6. Forms: form detection is turned on (done 2026-12-27). The contact form and the show-alerts signup appear under **Forms** in Netlify.
 7. To get an email for each message or signup, go to **Site configuration** → **Notifications** → **Emails and webhooks** → **Add notification** → **Email notification** → **New form submission**, and enter your email.
 
 ## 4. Point anasosadances.org at Netlify
